@@ -1,7 +1,7 @@
 
 # Elizabeth hi
 
-:computer: ""Inge Telamtica""
+:computer: ""Inge Telematica""
 :pencil: ""
 
 ## Vias de contacto
